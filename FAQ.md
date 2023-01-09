@@ -1,8 +1,6 @@
 This page includes frequently-asked questions 
 
-# Docker
-
-## container port is already allocated
+## Docker - container port is already allocated
 
 
 In case the following error occurs
