@@ -19,7 +19,7 @@ One must **stop the container that is still running**. This can be done as follo
    ```
 2. **Stop** the container using exactly the `CONTAINER ID` from above (here: `eddc62f0081d`).  
    `docker stop <YOUR_CONTAINER_ID>` - stops one or more running containers.
-3. **Remove** the container using exactly the `CONTAINER ID`  
+3. **Remove** the container using exactly the `CONTAINER ID`.  
    `docker rm <YOUR_CONTAINER_ID>` - remove one or more containers
 4. **Check** if no container is running anymore.  
    `docker ps` - the table should be empty now.  
