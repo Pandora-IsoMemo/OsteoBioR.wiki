@@ -1,3 +1,33 @@
+# Install app in a docker container (preferred)
+
+## Install docker
+
+* Windows: https://docs.docker.com/desktop/windows/install/
+* MacOS: https://docs.docker.com/desktop/install/mac-install/
+* Linux: https://docs.docker.com/desktop/install/linux-install/
+
+## Download and install docker image
+
+Run this code in a local terminal 
+
+```
+docker pull ghcr.io/pandora-isomemo/osteo-bior:main
+```
+
+## Start the application
+
+Start the App with this command:
+
+```
+docker run -p 3838:3838 ghcr.io/pandora-isomemo/osteo-bior:main
+```
+
+Now you can access the app locally via your web browser at `http://0.0.0.0:3838`
+
+---
+
+# Install app with all dependencies locally
+
 ## Install R
 
 - Windows: https://cran.r-project.org/bin/windows/base/
@@ -31,34 +61,3 @@ Run the app
 ```r
 OsteoBioR::startApplication()
 ```
-
----
-
-# Alternative: Run application in a docker container
-
-## Install docker
-
-* Windows: https://docs.docker.com/desktop/windows/install/
-* MacOS: https://docs.docker.com/desktop/install/mac-install/
-* Linux: https://docs.docker.com/desktop/install/linux-install/
-
-## Download and install docker image
-
-Run this code in a local terminal 
-
-```
-docker pull ghcr.io/pandora-isomemo/osteo-bior:main
-```
-
-## Start the application
-
-Start the App with this command:
-
-```
-docker run -p 3838:3838 ghcr.io/pandora-isomemo/osteo-bior:main
-```
-
-Now you can access the app locally via your web browser at `http://0.0.0.0:3838`
-
-
-
