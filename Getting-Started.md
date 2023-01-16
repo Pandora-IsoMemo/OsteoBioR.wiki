@@ -1,3 +1,5 @@
+If you should run into any problems, please read the **FAQ** section first!
+
 # Install app in a docker container (preferred)
 
 ## Install docker
