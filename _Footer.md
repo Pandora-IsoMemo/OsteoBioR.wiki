@@ -1,4 +1,4 @@
-This is the osteo-bior wiki!
+This is the OsteoBioR wiki!
 
 Please take your time and read these instructions carefully.
 
