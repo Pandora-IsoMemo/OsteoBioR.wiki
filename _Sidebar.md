@@ -1,2 +1,2 @@
 - [[ Home ]]
-- [[ Getting Started ]]
+- [[ Local install instructions ]]
