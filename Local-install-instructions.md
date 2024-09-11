@@ -64,10 +64,17 @@ http://127.0.0.1:3838/
 
 ## Download the app
 
-Run this code in a local R console
+Run this code in a local R console to add the PANDORA R Repository
 
 ```r
 options(repos = c(getOption("repos"), PANDORA = "https://Pandora-IsoMemo.github.io/drat/"))
+```
+
+Regenerate the C++ Files (OS and R Version dependent) that are needed for installing & compiling the Package
+
+```r
+# install.packages("rstantools")
+rstantools::rstan_config()
 ```
 
 Load and Install R Package
